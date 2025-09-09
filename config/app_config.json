@@ -1,0 +1,51 @@
+{
+  "app": {
+    "name": "Subtitle Editor",
+    "version": "1.0.0",
+    "window": {
+      "width": 1400,
+      "height": 900,
+      "min_width": 1200,
+      "min_height": 800
+    }
+  },
+  "video": {
+    "supported_formats": [
+      ".mp4",
+      ".avi",
+      ".mov",
+      ".mkv",
+      ".wmv",
+      ".flv"
+    ],
+    "max_file_size_mb": 2048,
+    "preview_quality": "medium",
+    "export_quality": "high"
+  },
+  "subtitle": {
+    "supported_formats": [
+      ".srt",
+      ".vtt",
+      ".ass",
+      ".ssa"
+    ],
+    "default_encoding": "utf-8",
+    "auto_save_interval": 300
+  },
+  "ffmpeg": {
+    "path": "tools/ffmpeg-master-latest-win64-gpl/bin/ffmpeg.exe",
+    "timeout": 3600,
+    "threads": 4
+  },
+  "ui": {
+    "theme": "default",
+    "font_family": "Segoe UI",
+    "font_size": 10,
+    "accent_color": "#0078d4"
+  },
+  "logging": {
+    "level": "INFO",
+    "max_file_size_mb": 10,
+    "backup_count": 5
+  }
+}
